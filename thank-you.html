@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thank You — WE KOKORO</title>
+  <meta name="description" content="Thank You for sharing with WE KOKORO." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <a href="index.html" class="logo">WE<br>KOKORO</a>
+    <nav class="nav-links">
+      <a href="index.html#concept">Concept</a>
+      <a href="index.html#formats">Journeys</a>
+      <a href="index.html#individuals">For professionals</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#example">Example journey</a>
+      <a href="index.html#faq">FAQ</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html#concept" onclick="toggleMenu()">Concept</a>
+    <a href="index.html#formats" onclick="toggleMenu()">Journeys</a>
+    <a href="index.html#individuals" onclick="toggleMenu()">For professionals</a>
+    <a href="index.html#how" onclick="toggleMenu()">How it works</a>
+    <a href="index.html#example" onclick="toggleMenu()">Example journey</a>
+    <a href="index.html#faq" onclick="toggleMenu()">FAQ</a>
+  </div>
+
+  <main>
+    <section class="section privacy-page">
+      <div class="container container-narrow">
+        <p class="label">Thank You</p>
+        <h1></h1>
+        <p></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text">WE<br>KOKORO</span>
+        <p>Experiential learning journeys for professionals who feel stuck, and for company groups that want to move forward.</p>
+      </div>
+      <div class="footer-contact">
+        <p>Write</p>
+        <a href="mailto:journeys@wekokoro.com">journeys@wekokoro.com</a>
+        <p>Based in Belgium, exploring the world</p>
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy &amp; GDPR</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      Don't just travel. WE KOKORO. © 2026
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
