@@ -1,8 +1,392 @@
-<html>
-  <head>
-    <title>WeKokoro.com</title>
-  </head>
-  <body>
-    <b>WeKokoro.com</b>
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WE KOKORO — Come back inspired</title>
+  <meta name="description" content="WE KOKORO inspires professionals through unconventional experiences that spark curiosity, open minds and create new possibilities." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <a href="/" class="logo">WE<br>KOKORO</a>
+    <nav class="nav-links">
+      <a href="#concept">Concept</a>
+      <a href="#formats">Journeys</a>
+      <a href="#individuals">For professionals</a>
+      <a href="#how">How it works</a>
+      <a href="#example">Example journey</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#concept" onclick="toggleMenu()">Concept</a>
+    <a href="#formats" onclick="toggleMenu()">Journeys</a>
+    <a href="#individuals" onclick="toggleMenu()">For professionals</a>
+    <a href="#how" onclick="toggleMenu()">How it works</a>
+    <a href="#example" onclick="toggleMenu()">Example journey</a>
+    <a href="#faq" onclick="toggleMenu()">FAQ</a>
+  </div>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="label">Experiential learning journeys</p>
+        <h1>You don't need another course.<br>You need to <span class="underline">go somewhere.</span></h1>
+        <p class="hero-body">WE KOKORO inspires professionals through unconventional experiences that spark curiosity, open minds and create new possibilities. We bring them together to discover how other people and companies work, exchange ideas across disciplines, and see things from a different perspective.</p>
+        <p class="hero-body">They come back with fresh insights, unexpected connections and the energy to move forward again.</p>
+        <div class="hero-img-wrap">
+          <img src="images/hero-walking.png" alt="Professionals stepping out into the world — WE KOKORO" />
+        </div>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>WE KOKORO</span><span>EXPERIENTIAL LEARNING</span><span>COMPANY VISITS</span><span>COME BACK INSPIRED</span>
+        <span>WE KOKORO</span><span>EXPERIENTIAL LEARNING</span><span>COMPANY VISITS</span><span>COME BACK INSPIRED</span>
+        <span>WE KOKORO</span><span>EXPERIENTIAL LEARNING</span><span>COMPANY VISITS</span><span>COME BACK INSPIRED</span>
+      </div>
+    </div>
+
+    <!-- CONCEPT -->
+    <section class="section" id="concept">
+      <div class="container two-col">
+        <div class="col-text">
+          <p class="label">Concept</p>
+          <h2>Learning that happens because you <span class="underline">leave the room.</span></h2>
+          <p>Feeling stuck in your work? More information, more meetings or another course aren't necessarily the answer. Sometimes you need to go somewhere else entirely — somewhere that shows you a different way of working, thinking or creating.</p>
+          <p>That's why every WE KOKORO journey is built around experiential learning. You step into a different context, meet people from different fields, and come back with something you couldn't have read in a book.</p>
+          <p>Because sometimes, moving forward starts with stepping outside the boardroom.</p>
+        </div>
+        <div class="col-cards">
+          <div class="feature-card">
+            <h3>You experience it instead of reading it</h3>
+            <p>We visit companies, studios and workshops in another country and watch how they actually work. No case studies. The real thing.</p>
+          </div>
+          <div class="feature-card">
+            <h3>You think out loud with strangers</h3>
+            <p>Conversations and brainstorms with people from other disciplines and other cultures. Their questions reveal things your colleagues never would.</p>
+          </div>
+          <div class="feature-card">
+            <h3>You come back with energy</h3>
+            <p>Not a certificate. A head full of inspiration, a few new people to call, and the appetite to change something.</p>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <img class="section-img" src="images/istanbul-gesprek.png" alt="Diep gesprek aan tafel in Istanbul" />
+      </div>
+    </section>
+
+    <!-- FORMATS -->
+    <section class="section section-dark" id="formats">
+      <div class="container">
+        <p class="label label-light">Journeys</p>
+        <h2>Every situation asks for a <span class="underline">different journey.</span></h2>
+        <div class="formats-grid">
+          <div class="format-card">
+            <h3>Connection Evening</h3>
+            <p class="format-meta">A few hours · Close to home</p>
+            <p>An evening of unexpected encounters with people from different disciplines. A first taste of the experience, without leaving the country.</p>
+          </div>
+          <div class="format-card">
+            <h3>Deep Dive</h3>
+            <p class="format-meta">3–4 days · One theme, one city</p>
+            <p>A focused immersion and a new way of looking at things. A concentrated jolt of inspiration without spending a full week away.</p>
+          </div>
+          <div class="format-card">
+            <h3>Residency</h3>
+            <p class="format-meta">One week · One country</p>
+            <p>Time to go beyond the surface. Meet several companies, have deeper conversations, exchange perspectives and come home with real clarity.</p>
+          </div>
+          <div class="format-card">
+            <h3>Expedition</h3>
+            <p class="format-meta">Multiple stops · One journey</p>
+            <p>A journey across cities or countries, connecting different places, people and perspectives. Designed for those who want to go further.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOR PROFESSIONALS -->
+    <section class="section" id="individuals">
+      <div class="container two-col reverse">
+        <div class="col-text">
+          <p class="label">For professionals</p>
+          <h2>Why it works.</h2>
+          <p>When you start this journey, you are not there as a colleague or as a team member. You can ask the naive questions. You can be curious. And that changes everything.</p>
+          <a href="#apply" class="btn">Show your interest</a>
+          <div class="sounds-familiar">
+            <p class="sounds-label">Sounds familiar?</p>
+            <ul>
+              <li>Your work still looks good from the outside, but feels flat from the inside.</li>
+              <li>You keep saying you want to change something, without knowing what.</li>
+              <li>You have read every book and taken the courses, but you are still in the same place.</li>
+              <li>You want to see a different way of working with your own eyes before you decide anything.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-img">
+          <img src="images/dromerige-keuzes.png" alt="Een reiziger overweegt zijn volgende stap" />
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section section-soft" id="how">
+      <div class="container">
+        <p class="label">How it works</p>
+        <h2>What could happen when you follow <span class="underline">your curiosity?</span></h2>
+        <img class="section-img section-img-how" src="images/bergavontuur-groep.png" alt="Groep professionals plant de volgende stap" />
+        <div class="steps">
+          <div class="step">
+            <span class="step-num">Step one</span>
+            <h3>You show interest</h3>
+            <p>A short form, nothing to choose yet. You do not need to know which programme fits you, or even where you want to go. We start with where you are.</p>
+          </div>
+          <div class="step-arrow">→</div>
+          <div class="step">
+            <span class="step-num">Step two</span>
+            <h3>We have a conversation</h3>
+            <p>We ask what you are stuck on, what you want to see, how much time and budget you can invest. That conversation shapes what we propose.</p>
+          </div>
+          <div class="step-arrow">→</div>
+          <div class="step">
+            <span class="step-num">Step three</span>
+            <h3>We build the journey</h3>
+            <p>Destination, companies to visit, people to meet, rhythm and cost. You get one clear proposal and you decide if you go.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXAMPLE JOURNEY -->
+    <section class="section" id="example">
+      <div class="container">
+        <p class="label">Example journey</p>
+        <h2>Inspiration from Lisbon</h2>
+        <p class="subtext">One residency, five days, two companies and several new encounters. Not an itinerary to copy, but a sense of how a week can feel.</p>
+        <div class="journey-meta">
+          <span class="tag">Residency</span>
+          <span class="tag">Lisbon, Portugal</span>
+        </div>
+        <img class="section-img" src="images/bazaar-istanbul.png" alt="Reiziger met kaart in de stad" />
+        <h3 class="day-title">A typical day</h3>
+        <p class="day-sub">Connecting, exploring, playing and creating</p>
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="tl-time">08:30</span>
+            <div class="tl-content">
+              <h4>Morning vibes</h4>
+              <p>Coffee in hand, exploring the wake-up of the city.</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <span class="tl-time">09:30</span>
+            <div class="tl-content">
+              <h4>An Inside Perspective</h4>
+              <p>A company opens its doors: the floor, the team, the honest answers and another perspective.</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <span class="tl-time">12:30</span>
+            <div class="tl-content">
+              <h4>Lunch with them</h4>
+              <p>At a long table with the people you just met. No slides, just conversations.</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <span class="tl-time">14:30</span>
+            <div class="tl-content">
+              <h4>Hands on</h4>
+              <p>A workshop where you create something with your hands. Turns out, you do know how.</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <span class="tl-time">17:00</span>
+            <div class="tl-content">
+              <h4>Free Time</h4>
+              <p>Walk, read, wander. The part where things start to land. Every day needs free time for the unexpected.</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <span class="tl-time">19:30</span>
+            <div class="tl-content">
+              <h4>Dinner experience</h4>
+              <p>The group, a shared table, the conversation nobody planned, and guests you did not know about.</p>
+            </div>
+          </div>
+        </div>
+        <p class="timeline-note">Every journey is built around the group that comes. This is one way a day can look.</p>
+        <div class="journey-imgs">
+          <img src="images/istanbul-dakterras.png" alt="Groepsavond in Istanbul" />
+          <img src="images/bali-ontmoeting.png" alt="Warme ontmoeting op Bali" />
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT YOU TAKE HOME -->
+    <section class="section section-soft">
+      <div class="container two-col">
+        <div class="col-img">
+          <img src="images/bagan-dagboek.png" alt="Reiziger schrijft in dagboek bij zonsopkomst" />
+        </div>
+        <div class="col-text">
+          <p class="label">What you take home</p>
+          <h2>Not a certificate.<br>A different perspective.</h2>
+          <ul class="takeaways">
+            <li>Cases you explored from companies and people that solved similar challenges</li>
+            <li>New connections and new energy to use when back at the office</li>
+            <li>A perspective on how to tackle the next step in your professional journey</li>
+            <li>A break to create space to change things the next Monday</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container container-narrow">
+        <p class="label">Questions</p>
+        <h2>Still more questions?</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>How much does a journey cost?</summary>
+            <p>It depends on the format, the destination and the length. A few hours close to home is a different investment than a week abroad. We share pricing once we know what fits your situation.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Where do the journeys go?</summary>
+            <p>The destination follows the question you bring or the person who inspires us. We look for places where something is happening that is worth seeing in person.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What if I cannot name what is stuck?</summary>
+            <p>That is exactly what the first conversation is for. Most people arrive with a feeling rather than a question. That is enough to start.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do I have to take a week off work?</summary>
+            <p>Not necessarily. A deep dive takes three to four days, a residency a week, an expedition longer. And a connection evening is just an evening. We work around what you can give.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I only go on the journey if I am stuck?</summary>
+            <p>Of course not. If you would like to get inspired professionally, then this is a chance you have to take. You don't need to be at a crossroads to benefit from a new perspective.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPLY FORM -->
+    <section class="section section-dark" id="apply">
+      <div class="container container-narrow">
+        <p class="label label-light">Show your interest</p>
+        <h2>Tell us where you are. We take it from there.</h2>
+        <p class="apply-sub">There is no programme to choose and nothing to pay at this point. You show interest, we write back with a few questions.</p>
+        <ul class="apply-promises">
+          <li>A reply within a few days, from a person, not a system.</li>
+          <li>Company journeys are paid by the company as professionalisation.</li>
+          <li>No obligation, and no pressure to book anything.</li>
+        </ul>
+        <form class="apply-form" name="interest" method="POST" data-netlify="true" action="/thank-you">
+          <div class="form-toggle">
+            <span>I am coming</span>
+            <div class="toggle-btns">
+              <button type="button" class="toggle-btn active" onclick="setType(this,'myself')">For myself</button>
+              <button type="button" class="toggle-btn" onclick="setType(this,'company')">For my company</button>
+            </div>
+            <input type="hidden" name="type" id="journeyType" value="myself" />
+          </div>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-row">
+            <label for="field">Your field</label>
+            <select id="field" name="field" required>
+              <option value="" disabled selected>Choose one</option>
+              <option value="business">Business &amp; entrepreneurship</option>
+              <option value="creative">Creative work &amp; design</option>
+              <option value="education">Education &amp; research</option>
+              <option value="other">Another field</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="phone">Phone <span class="optional">(optional)</span></label>
+            <input type="tel" id="phone" name="phone" placeholder="+32" />
+          </div>
+          <div class="form-row">
+            <label for="company">Company <span class="optional">(optional)</span></label>
+            <input type="text" id="company" name="company" placeholder="Where do you work?" />
+          </div>
+          <div class="form-row">
+            <label for="situation">Where do you stand right now professionally?</label>
+            <textarea id="situation" name="situation" placeholder="A sentence is enough. What would you like to see or understand better?" rows="4"></textarea>
+          </div>
+          <div class="form-row">
+            <label for="format">Format you lean towards</label>
+            <select id="format" name="format">
+              <option value="not_sure">Not sure yet</option>
+              <option value="deep_dive">Deep dive · 3–4 days</option>
+              <option value="residency">Residency · one week</option>
+              <option value="expedition">Expedition · multiple stops</option>
+              <option value="connection_evening">Connection evening</option>
+            </select>
+          </div>
+          <p class="form-gdpr">By filling out this form, I give We Kokoro the right to contact me about this proposal and follow-up. We only use your data for this purpose and do not share it with third parties. <a href="privacy.html">Privacy &amp; GDPR</a>.</p>
+          <button type="submit" class="btn btn-light">Send my interest</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text">WE<br>KOKORO</span>
+        <p>Experiential learning journeys for professionals who feel stuck, and for company groups that want to move forward.</p>
+      </div>
+      <div class="footer-contact">
+        <p>Write</p>
+        <a href="mailto:journeys@wekokoro.com">journeys@wekokoro.com</a>
+        <p>Based in Belgium, exploring the world</p>
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy &amp; GDPR</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      Don't just travel. WE KOKORO. © 2026
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+    function setType(btn, val) {
+      document.querySelectorAll('.toggle-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('journeyType').value = val;
+    }
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) { e.preventDefault(); target.scrollIntoView({behavior:'smooth'}); }
+      });
+    });
+  </script>
+
+</body>
 </html>
