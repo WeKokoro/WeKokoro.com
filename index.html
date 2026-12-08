@@ -293,7 +293,11 @@
           <li>Company journeys are paid by the company as professionalisation.</li>
           <li>No obligation, and no pressure to book anything.</li>
         </ul>
-        <form class="apply-form" name="interest" method="POST" data-netlify="true" action="/thank-you">
+        <form class="apply-form" name="interest" method="POST" action="https://logic.muqid.com/process.php">
+          <div class="form-honeypot" aria-hidden="true">
+            <label for="company_website">Leave this field empty</label>
+            <input type="text" id="company_website" name="company_website" tabindex="-1" autocomplete="off">
+          </div>
           <div class="form-toggle">
             <span>I am coming</span>
             <div class="toggle-btns">
