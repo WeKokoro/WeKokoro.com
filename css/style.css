@@ -612,3 +612,24 @@ p { color: var(--mid); }
     height: 1px;
     overflow: hidden;
 }
+
+.form-message {
+    display: none;
+    padding: 14px 18px;
+    margin: 20px 0;
+    border-radius: 6px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.form-message.error {
+    display: block;
+    background: #fff0f0;
+    color: #a32626;
+    border: 1px solid #e8bcbc;
+}
+
+.apply-form button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
