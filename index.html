@@ -347,6 +347,7 @@
             </select>
           </div>
           <p class="form-gdpr">By filling out this form, I give We Kokoro the right to contact me about this proposal and follow-up. We only use your data for this purpose and do not share it with third parties. <a href="privacy.html">Privacy &amp; GDPR</a>.</p>
+          <div id="formMessage" class="form-message" role="alert" aria-live="polite"></div>
           <button type="submit" class="btn btn-light">Send my interest</button>
         </form>
       </div>
@@ -375,6 +376,26 @@
   </footer>
 
   <script>
+    if (field) {
+                field.focus();
+                field.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'center'
+                });
+            }
+        }
+    } catch (error) {
+        formMessage.textContent =
+            'Unable to send your message. Please try again later.';
+
+        formMessage.classList.add('error');
+
+    } finally {
+        submitButton.disabled = false;
+        submitButton.textContent = originalText;
+    }
+    });
+    
     function toggleMenu() {
       document.getElementById('mobileMenu').classList.toggle('open');
     }
@@ -390,7 +411,6 @@
         if (target) { e.preventDefault(); target.scrollIntoView({behavior:'smooth'}); }
       });
     });
-  </script>
-
+  </script>  
 </body>
 </html>
