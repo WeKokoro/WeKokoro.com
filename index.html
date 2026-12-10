@@ -376,7 +376,45 @@
   </footer>
 
   <script>
-    if (field) {
+    const form = document.getElementById('interestForm');
+    const formMessage = document.getElementById('formMessage');
+    form.addEventListener('submit', async function(event) {
+      event.preventDefault();
+      formMessage.textContent = '';
+      formMessage.className = 'form-message';
+      
+      const submitButton = form.querySelector('[type="submit"]');
+      const originalText = submitButton.textContent;
+
+      submitButton.disabled = true;
+      submitButton.textContent = 'Sending...';
+
+      try {
+        const response = await fetch(form.action, {
+        method: 'POST',
+        body: new URLSearchParams(new FormData(form))
+        });
+
+        const result = await response.json();
+        
+        if (result.success) {
+            window.location.href = 'https://wekokoro.com/thank-you';
+            return;
+        }
+
+        formMessage.textContent =
+            result.message || 'Something went wrong. Please try again.';
+
+        formMessage.classList.add('error');
+
+        // Naar het eerste ongeldige veld scrollen
+        if (result.errors && Object.keys(result.errors).length > 0) {
+            const firstError = Object.keys(result.errors)[0];
+            const field = form.querySelector(
+                '[name="' + firstError + '"]'
+            );
+
+            if (field) {
                 field.focus();
                 field.scrollIntoView({
                     behavior: 'smooth',
@@ -384,7 +422,8 @@
                 });
             }
         }
-    } catch (error) {
+
+      } catch (error) {
         formMessage.textContent =
             'Unable to send your message. Please try again later.';
 
@@ -394,7 +433,8 @@
         submitButton.disabled = false;
         submitButton.textContent = originalText;
     }
-    });
+});
+   
     
     function toggleMenu() {
       document.getElementById('mobileMenu').classList.toggle('open');
